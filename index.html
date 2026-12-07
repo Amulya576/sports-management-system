@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITMS - Sports Infrastructure & Talent Management System</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js">
+    </script>
+    <link rel="stylesheet" href="index.css">
+    </head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon">🏅</div>
+            <span>SITMS</span>
+        </div>
+        <nav>
+            <a data-page="dashboard" class="active"><span class="nav-icon">📊</span> <span>Dashboard</span></a>
+            <a data-page="facilities"><span class="nav-icon">🏟️</span> <span>Facilities</span></a>
+            <a data-page="athletes"><span class="nav-icon">🏃</span> <span>Athletes</span></a>
+            <a data-page="coaches"><span class="nav-icon">👨‍🏫</span> <span>Coaches & Academies</span></a>
+            <a data-page="tournaments"><span class="nav-icon">🏆</span> <span>Tournaments</span></a>
+            <a data-page="talent"><span class="nav-icon">🔍</span> <span>Talent Identification</span></a>
+            <a data-page="reports"><span class="nav-icon">📈</span> <span>Reports & Analytics</span></a>
+            <a data-page="notifications"><span class="nav-icon">🔔</span> <span>Notifications</span></a>
+        </nav>
+        
+    </aside>
+
+    <div class="main-content">
+        <div class="topbar">
+            <h2 id="pageTitle">📊 Dashboard</h2>
+            <div class="topbar-actions">
+                <span style="font-size:0.85rem;color:#666;">👤 Admin User</span>
+                <button class="btn btn-outline btn-sm" onclick="showToast('System is running smoothly!')">🔔 Notifications <span id="notifBadge" style="background:#e74c3c;color:#fff;border-radius:50%;padding:2px 7px;font-size:0.7rem;margin-left:4px;">3</span></button>
+            </div>
+        </div>
+        <div class="content-area" id="contentArea"></div>
+    </div>
+
+    <div id="modalContainer"></div>
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="index.js"></script>
+    </body>
+</html>
